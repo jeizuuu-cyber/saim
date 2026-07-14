@@ -712,7 +712,7 @@ export default function App() {
                     <div className="relative mx-auto max-w-3xl aspect-video rounded-sm overflow-hidden shadow-[0_40px_80px_-30px_rgba(43,38,32,0.35)] border border-[#2b2620]/15 bg-[#2b2620]/5">
                       {content.filmVideo ? (
                         <video 
-                          src="/brand-film.mp4"
+                          src="/assets/brand-film.mp4"
                           controls
                           playsInline
                           className="w-full h-full object-cover"
