@@ -1,0 +1,6 @@
+{
+  "name": "사임 (Saim)",
+  "description": "한 방울의 포도주에 담긴 품격, 한국의 미학과 전통 이야기를 현대적인 감각으로 빚어낸 프리미엄 포도주 사임(Saim)의 브랜드 쇼룸입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

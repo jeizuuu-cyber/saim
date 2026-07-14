@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#faf6ee"/>
+  <circle cx="150" cy="150" r="130" stroke="#a6813c" stroke-width="0.5" fill="none" opacity="0.3"/>
+  <rect x="30" y="30" width="240" height="240" rx="4" fill="none" stroke="#2b2620" stroke-width="0.5" opacity="0.15"/>
+  
+  <g transform="translate(150, 150)">
+    <!-- Aroma/Vapor rings -->
+    <ellipse cx="0" cy="0" rx="60" ry="20" fill="none" stroke="#a6813c" stroke-width="0.5" opacity="0.4"/>
+    <ellipse cx="0" cy="-20" rx="40" ry="12" fill="none" stroke="#2b2620" stroke-width="0.5" opacity="0.3"/>
+    <ellipse cx="0" cy="-40" rx="20" ry="6" fill="none" stroke="#a6813c" stroke-width="1" opacity="0.5"/>
+    
+    <!-- Traditional Incense burner shape / Aroma beaker -->
+    <path d="M-30,40 L30,40 L45,10 L-45,10 Z" fill="#2b2620" opacity="0.8"/>
+    <path d="M-35,10 L35,10 L25,-15 L-25,-15 Z" fill="#2b2620" opacity="0.9"/>
+    <!-- Feet -->
+    <path d="M-30,40 L-35,55 L-20,55 Z" fill="#2b2620"/>
+    <path d="M30,40 L35,55 L20,55 Z" fill="#2b2620"/>
+  </g>
+  
+  <text x="150" y="245" font-family="'Noto Serif KR', serif" font-size="11" fill="#2b2620" text-anchor="middle" font-weight="bold" letter-spacing="1">ALCHEMIST EMBLEM</text>
+</svg>

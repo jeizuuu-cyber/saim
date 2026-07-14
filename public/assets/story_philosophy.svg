@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#faf6ee"/>
+  <rect x="15" y="15" width="770" height="770" fill="none" stroke="#2b2620" stroke-width="0.5" opacity="0.2"/>
+  
+  <g transform="translate(400, 360)">
+    <!-- Concentric circles for zen philosophy -->
+    <circle cx="0" cy="0" r="180" stroke="#a6813c" stroke-width="0.5" fill="none" opacity="0.3"/>
+    <circle cx="0" cy="0" r="170" stroke="#2b2620" stroke-width="1" fill="none" opacity="0.1" stroke-dasharray="4,4"/>
+    <circle cx="0" cy="0" r="140" stroke="#a6813c" stroke-width="1" fill="none" opacity="0.2"/>
+    
+    <!-- Wine glass silhouette inside -->
+    <path d="M-30,-80 L30,-80 C40,-80 45,-50 45,-10 C45,30 20,60 0,60 C-20,60 -45,30 -45,-10 C-45,-50 -40,-80 -30,-80 Z" fill="none" stroke="#2b2620" stroke-width="2"/>
+    <line x1="0" y1="60" x2="0" y2="120" stroke="#2b2620" stroke-width="2"/>
+    <path d="M-25,120 L25,120" stroke="#2b2620" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Fluid golden reflection inside glass -->
+    <path d="M-38,-20 Q-20,-10 0,-20 T38,-20 C42,-10 42,0 42,10 C42,25 20,55 0,55 C-20,55 -42,25 -42,10 C-42,0 -42,-10 -38,-20 Z" fill="#a6813c" opacity="0.25"/>
+  </g>
+  
+  <text x="400" y="700" font-family="'Noto Serif KR', serif" font-size="22" fill="#2b2620" text-anchor="middle" letter-spacing="4">브랜드 철학 (Philosophy)</text>
+  <text x="400" y="730" font-family="sans-serif" font-size="12" fill="#a6813c" text-anchor="middle" letter-spacing="2">DIGNITY IN EVERY SINGLE DROP</text>
+</svg>

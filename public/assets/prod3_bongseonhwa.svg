@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#faf9f6"/>
+  <rect x="10" y="10" width="380" height="380" fill="none" stroke="#2b2620" stroke-width="0.5" opacity="0.1"/>
+  
+  <g transform="translate(200, 200)">
+    <!-- Flower stem and leaves -->
+    <path d="M0,120 Q10,20 0,-80" fill="none" stroke="#2b2620" stroke-width="2" opacity="0.4"/>
+    <path d="M5,40 Q40,30 60,50 Q30,65 5,40" fill="#2b2620" opacity="0.15"/>
+    <path d="-5,10 Q-40,0 -60,20 Q-30,35 -5,10" fill="#2b2620" opacity="0.15"/>
+    
+    <!-- Flower Petals (Elegant red bloom) -->
+    <g fill="#6b2737" opacity="0.8">
+      <!-- Central flower -->
+      <path d="M0,-80 C15,-100 35,-100 30,-80 C25,-60 10,-70 0,-80 Z"/>
+      <path d="M0,-80 C-15,-100 -35,-100 -30,-80 C-25,-60 -10,-70 0,-80 Z"/>
+      <path d="M0,-80 C15,-60 30,-50 15,-40 C0,-30 -5,-55 0,-80 Z"/>
+      <path d="M0,-80 C-15,-60 -30,-50 -15,-40 C0,-30 5,-55 0,-80 Z"/>
+      
+      <!-- Flower Center -->
+      <circle cx="0" cy="-72" r="6" fill="#a6813c"/>
+    </g>
+  </g>
+  
+  <text x="200" y="360" font-family="'Noto Serif KR', serif" font-size="14" fill="#2b2620" text-anchor="middle" letter-spacing="2">초충도 — 봉선화</text>
+</svg>
