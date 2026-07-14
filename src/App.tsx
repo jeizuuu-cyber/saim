@@ -166,7 +166,7 @@ const DEFAULT_CONTENT: EditableContent = {
   "filmTitle": "Blossom, 얼룩에서 피어난 첫번째 포도",
   "filmDesc": "사임은 우연한 흔적을 예술로 바라보는 시선에서 시작되었습니다. 술 얼룩에서 「묵포도도」를 피워낸 신사임당의 정신을 오늘의 크리에이터들에게 이어가는 브랜드입니다. \n그 철학과 세계관을 담아낸 브랜드 필름을 만나보세요.",
   "filmLabel": "Brand Film — “墨葡萄圖” 3:40",
-  "filmVideo": "",
+  filmVideo: "/brand-film.mp4",
   "productsTitle": "초충도의 세계관에서 피어난\n네 가지 자연의 술",
   "productsDesc": "신사임당의 화폭 속 생명들을 하나씩 술로 옮겨 담았습니다.\n잔을 바꿔가며 사임의 세계를 감상해 보세요.",
   "prod1Title": "초충도 — 묵포도도",
@@ -712,7 +712,7 @@ export default function App() {
                     <div className="relative mx-auto max-w-3xl aspect-video rounded-sm overflow-hidden shadow-[0_40px_80px_-30px_rgba(43,38,32,0.35)] border border-[#2b2620]/15 bg-[#2b2620]/5">
                       {content.filmVideo ? (
                         <video 
-                          src={content.filmVideo} 
+                          src="/brand-film.mp4"
                           controls
                           playsInline
                           className="w-full h-full object-cover"
